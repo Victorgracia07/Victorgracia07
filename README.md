@@ -1,162 +1,92 @@
+
 <div align="center">
 
-<img src="./Victor%20Gracia_%20Full-Stack%20Digital%20Solutions.png" width="100%" alt="Victor Gracia - Full-Stack Developer" />
-
-<br/>
-
-<a href="https://github.com/Victorgracia07">
-  <img src="https://img.shields.io/badge/GitHub-View%20Profile-172554?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/victor-francisco-gracia-417200428/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<img src="./Victor%20Gracia_%20Full-Stack%20Digital%20Solutions.png" width="100%" alt="Victor Gracia — Full-Stack Developer" />
 
 <br/><br/>
 
 # VICTOR GRACIA
 
-### Full-Stack Developer
+### FULL-STACK DEVELOPER
 
-**Building digital solutions. Creating meaningful experiences.**
+Building digital products through code, creativity and technology.
 
-*Technology · Creativity · Innovation · Continuous Growth*
+<br/>
+
+<a href="https://github.com/Victorgracia07">GITHUB</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/victor-francisco-gracia-417200428/">LINKEDIN</a>
 
 </div>
 
 ---
 
-<h2 align="center">01 — ABOUT ME</h2>
+## PROFILE
 
-I'm **Victor Gracia**, a Computer Science Engineering student and aspiring Full-Stack Developer passionate about technology, software development and creative problem-solving.
+I am a Computer Science Engineering student and Full-Stack Developer interested in building practical, scalable and user-focused digital solutions.
 
-I enjoy transforming ideas into functional digital products, building practical applications and exploring technologies that create meaningful solutions.
+My work combines software development, interface design and problem-solving. I enjoy turning ideas into functional applications, learning modern technologies and developing projects that address real-world needs.
 
-My journey combines software development, design and continuous learning, with a strong interest in creating modern and user-friendly digital experiences.
-
-**Currently focused on:**
-
-- Full-Stack Web Development
-- Software Engineering and Application Development
-- Artificial Intelligence and Machine Learning
-- Building real-world projects
-- Improving technical and problem-solving skills
+**Areas of interest:** Full-Stack Development · Software Engineering · UI/UX · Artificial Intelligence
 
 ---
 
-<h2 align="center">02 — TECHNOLOGIES & TOOLS</h2>
+## TECHNICAL SKILLS
 
-<div align="center">
+**Frontend**
 
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML CSS JavaScript React" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript and React" />
 
 **Programming**
 
 <img src="https://skillicons.dev/icons?i=python" alt="Python" />
 
-<br/><br/>
+**Tools**
 
-**Development Environment**
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code" />
-
-<br/><br/>
-
-**UI Framework**
-
-<img src="https://img.shields.io/badge/Ant%20Design-1677FF?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" />
-
-</div>
+**UI Library:** Ant Design
 
 ---
 
-<h2 align="center">03 — FEATURED PROJECT</h2>
+## SELECTED PROJECT
 
-<div align="center">
+### KINKITA — STORE MANAGEMENT SYSTEM
 
-### KINKITA STORE MANAGEMENT SYSTEM
+A web-based management system designed to organize store operations and simplify business workflows.
 
-*A business management solution designed to simplify and organize daily store operations.*
+**Project focus**
+- Product and inventory management
+- Sales and purchase operations
+- Supplier management
+- Business reporting
 
-</div>
+**Technologies:** React · JavaScript · CSS · Ant Design
 
-Kinkita is a store management platform focused on helping businesses manage their operations through an organized digital environment.
-
-| Module | Functionality |
-|:--|:--|
-| Products | Product registration and management |
-| Sales | Sales operations |
-| Purchases | Purchase management |
-| Suppliers | Supplier information |
-| Inventory | Stock management |
-| Reports | Business reporting |
-
-**Technologies:** React · JavaScript · Ant Design · CSS
-
-<div align="center">
-
-<a href="https://github.com/Victorgracia07?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
-</a>
-
-</div>
+<a href="https://github.com/Victorgracia07?tab=repositories">Explore repositories →</a>
 
 ---
 
-<h2 align="center">04 — CURRENT LEARNING & FOCUS</h2>
+## CURRENT FOCUS
 
-| Area | Focus |
-|:--|:--|
-| Web Development | Building responsive and modern applications |
-| Software Engineering | Clean code and maintainable solutions |
-| UI/UX Design | Creating intuitive digital experiences |
-| Artificial Intelligence | Exploring AI and Machine Learning |
-| Problem Solving | Improving logical and analytical thinking |
+- Developing modern web applications.
+- Improving software architecture and code quality.
+- Strengthening problem-solving skills.
+- Exploring Artificial Intelligence and Machine Learning.
+- Building practical projects and expanding technical knowledge.
 
 ---
 
-<h2 align="center">05 — EXPLORE MY GITHUB</h2>
+## CONNECT
 
-<div align="center">
+Interested in technology, collaboration and building meaningful digital solutions.
 
-<a href="https://github.com/Victorgracia07?tab=repositories">
-  <img src="https://img.shields.io/badge/MY%20REPOSITORIES-Explore%20Projects-172554?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/Victorgracia07?tab=stars">
-  <img src="https://img.shields.io/badge/STARRED%20PROJECTS-View%20Stars-1D4ED8?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<h2 align="center">06 — LET'S CONNECT</h2>
-
-<div align="center">
-
-I'm always interested in learning, collaborating and connecting with people who are passionate about technology and innovation.
+<a href="https://github.com/Victorgracia07">GitHub</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/victor-francisco-gracia-417200428/">LinkedIn</a>
 
 <br/>
 
-<a href="https://github.com/Victorgracia07">
-  <img src="https://img.shields.io/badge/GitHub-Victorgracia07-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/victor-francisco-gracia-417200428/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**VICTOR GRACIA**  
+*Designing. Developing. Improving.*
 
-<br/><br/>
-
-### THINK. BUILD. INNOVATE.
-
-*Every line of code is another step forward.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B70,100:0284C7&height=110&section=footer" width="100%" />
-
-</div>
